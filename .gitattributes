@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+loader.cfg -text
+translations.tsv text eol=lf
+*.ps1 text eol=lf

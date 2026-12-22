@@ -1,0 +1,16 @@
+*.exe
+*.dll
+*.po
+*.zip
+*.log
+*.tmp
+override.cfg
+melvor_zh_polish/
+backup/
+work/
+dist/
+*.pck
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

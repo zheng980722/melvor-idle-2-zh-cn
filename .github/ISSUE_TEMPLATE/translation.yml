@@ -1,0 +1,33 @@
+name: 翻译与排版反馈
+description: 报告错译、术语不一致、文字溢出或缺字
+title: "[翻译] "
+body:
+  - type: markdown
+    attributes:
+      value: 请勿上传存档、存档代码或账号信息。涉及剧情时，请在标题注明含剧透。
+  - type: input
+    id: version
+    attributes:
+      label: 游戏和 Mod 版本
+      placeholder: "0.11.9-alpha.7 / v2.0.0"
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: 出现位置
+      placeholder: "任务名、物品名称或技能面板"
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: 当前显示的文字和问题
+      description: 可附截图。若同一术语有不同译名，请注明另一处出现的位置。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议改法或英文原文
+      description: 有更合适的说法或上下文时，欢迎在这里补充。
